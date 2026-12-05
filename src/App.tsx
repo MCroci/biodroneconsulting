@@ -790,6 +790,13 @@ export default function App() {
                 Progetto finanziato nell'ambito del PEI AGRI SRG01<br/>
                 Regione Lombardia (2026-2028)
               </p>
+              <p className="text-sm mt-4">
+                Responsabile scientifico:{' '}
+                <a href="https://michele-croci-website.vercel.app" className="text-white underline underline-offset-2 hover:text-gray-200 transition-colors">
+                  Michele Croci
+                </a>
+                , Università Cattolica del Sacro Cuore
+              </p>
             </div>
             <div>
               <h4 className="text-white mb-4">Link Rapidi</h4>
